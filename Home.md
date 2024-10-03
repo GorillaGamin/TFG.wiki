@@ -35,7 +35,7 @@ pip install pygame
 Run the game by executing:
 python TFG.py
 License
-Refer to the [License](https://github.com/GorillaGamin/TFG/Lisence.md) for usage rights and restrictions.
+Refer to the [License](https://github.com/GorillaGamin/TFG/blob/main/License.md) for usage rights and restrictions.
 
 Frequently Asked Questions
 Can I modify the game?
